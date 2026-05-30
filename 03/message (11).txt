@@ -1,0 +1,174 @@
+[
+  {
+    "criterion": "Uses the provided cannon_spritesheet.png and cannonball.png assets for visuals.",
+    "score": 20,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Inspect the appropriate sprite nodes for the cannon as well as the cannonball and validate they have the attached images for textures.",
+      "assets": [],
+      "explanation": "Keeps game look fidelity "
+    }
+  },
+  {
+    "criterion": "Delivers a zip with folder \"cannons\" containing project.godot, and all scenes, scripts, and assets needed to run.",
+    "score": 20,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Inspect the zip file to validate it contains one single folder named cannons with the whole project in it.",
+      "assets": [],
+      "explanation": "Validates deliverable requirement."
+    }
+  },
+  {
+    "criterion": "Uses a light blue background color for the scene.",
+    "score": 4,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Run the project and visually confirm the background color.",
+      "assets": [],
+      "explanation": "Ensures correct scene background styling."
+    }
+  },
+  {
+    "criterion": "Displays a UI panel below the cannon that contains angle input, force input, and a \"Fire!\" button.",
+    "score": 15,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Run the project and visually confirm UI placement relative to the player.",
+      "assets": [
+        "feather://75cc1299-9961-4f06-b188-b3058a1822dd"
+      ],
+      "explanation": "Ensures UI layout matches requirement."
+    }
+  },
+  {
+    "criterion": "Removes the projectile after 10 seconds from instancing.",
+    "score": 5,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Fire a projectile and measure time until it disappears.",
+      "assets": [],
+      "explanation": "Ensures cleanup of projectiles over time."
+    }
+  },
+  {
+    "criterion": "Applies gravity to the projectile causing a curved trajectory.",
+    "score": 9,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Fire a projectile and observe it following a parabolic path downward over time.",
+      "assets": [],
+      "explanation": "Validates gravity influence on projectile."
+    }
+  },
+  {
+    "criterion": "Launches the projectile so higher force increases initial speed, and angle changes the initial direction.",
+    "score": 20,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Change angle and force inputs, fire multiple times, and observe trajectory differences.",
+      "assets": [],
+      "explanation": "Ensures input values affect projectile behavior."
+    }
+  },
+  {
+    "criterion": "Includes a \"Fire!\" button that instantiates a projectile when pressed.",
+    "score": 9,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Run the project, press the button, and observe a projectile being created",
+      "assets": [],
+      "explanation": "Validates existence and function of the fire action."
+    }
+  },
+  {
+    "criterion": "Initializes the force input field with a default value of 500.",
+    "score": 5,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Run the project and check the initial value displayed in the force input.",
+      "assets": [],
+      "explanation": "Ensures correct default force value."
+    }
+  },
+  {
+    "criterion": "Initializes the angle input field with a default value of 45.",
+    "score": 5,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Run the project and check the initial value displayed in the angle input.",
+      "assets": [],
+      "explanation": "Ensures correct default angle value."
+    }
+  },
+  {
+    "criterion": "Provides two input fields representing angle and force that can be adjusted by manually typing a value as well as clicking the up or down arrows to move the value in increments of 1 per step.",
+    "score": 9,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Run the project and visually confirm presence of two separate inputs for angle and force that can be adjusted by manually typing a value as well as clicking the up or down arrows to move the value in increments of 1 per step.",
+      "assets": [],
+      "explanation": "Ensures correct UI inputs are present."
+    }
+  },
+  {
+    "criterion": "Uses angle values such that 0° points right and 90° points upward.",
+    "score": 9,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Set angle to 0 and 90 and observe the cannon orientation directions.",
+      "assets": [],
+      "explanation": "Ensures correct angle reference system."
+    }
+  },
+  {
+    "criterion": "Rotates the cannon in real time according to the angle input value.",
+    "score": 12,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Change the angle value during runtime and observe the cannon orientation updating immediately.",
+      "assets": [],
+      "explanation": "Validates dynamic rotation behavior."
+    }
+  },
+  {
+    "criterion": "Places the player cannon on the left side on top of the platform.",
+    "score": 5,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Run the project and visually confirm cannon position relative to the platform.",
+      "assets": [],
+      "explanation": "Ensures correct spatial placement of the cannon."
+    }
+  },
+  {
+    "criterion": "Ensures the platform has collision and prevents cannonballs from passing through.",
+    "score": 9,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Run the game, fire a cannonball, and confirm it collides with and rests or bounces on the platform.",
+      "assets": [],
+      "explanation": "Validates physics collision behavior of the platform."
+    }
+  },
+  {
+    "criterion": "Displays a rectangular platform sized 500 by 100 in project units, filled with a solid brown color.",
+    "score": 15,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Run the project and visually inspect the platform size and color.",
+      "assets": [],
+      "explanation": "Ensures platform meets specified size and visual requirements."
+    }
+  },
+  {
+    "criterion": "Ensures the project runs in Godot with a valid project.godot file inside a folder named \"cannons\".",
+    "score": 20,
+    "forms": {
+      "type": "In-application check",
+      "assessment_process": "Open the zip file and confirm the folder structure and presence of project.godot.",
+      "assets": [],
+      "explanation": "Verifies correct final deliverable structure."
+    }
+  }
+]

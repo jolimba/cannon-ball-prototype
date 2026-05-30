@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://dkcnxgybkw4df"]
+
+[ext_resource type="Script" uid="uid://c7es474ikv4im" path="res://scripts/World.gd" id="1_7g83o"]
+[ext_resource type="PackedScene" uid="uid://c0khgmmr1tqhq" path="res://scenes/Platform.tscn" id="1_kqs1s"]
+[ext_resource type="PackedScene" uid="uid://bs48utn7a4ujv" path="res://scenes/Cannon.tscn" id="2_32lhk"]
+
+[node name="World" type="Node2D" unique_id=1248647907 node_paths=PackedStringArray("angleInput", "forceInput")]
+script = ExtResource("1_7g83o")
+angleInput = NodePath("AngleInput")
+forceInput = NodePath("ForceInput")
+
+[node name="Platform" parent="." unique_id=590914562 instance=ExtResource("1_kqs1s")]
+position = Vector2(342, 579)
+
+[node name="Cannon" parent="." unique_id=1678546797 instance=ExtResource("2_32lhk")]
+position = Vector2(180, 506)
+
+[node name="Angle" type="Label" parent="." unique_id=1147740339]
+offset_left = 94.0
+offset_top = 540.0
+offset_right = 138.0
+offset_bottom = 589.0
+text = "Angle
+"
+
+[node name="Force" type="Label" parent="." unique_id=1203156752]
+offset_left = 93.0
+offset_top = 571.0
+offset_right = 136.0
+offset_bottom = 594.0
+text = "Force"
+
+[node name="AngleInput" type="SpinBox" parent="." unique_id=1880341963]
+offset_left = 143.0
+offset_top = 533.0
+offset_right = 236.5
+offset_bottom = 564.0
+max_value = 360.0
+value = 45.0
+rounded = true
+update_on_text_changed = true
+
+[node name="ForceInput" type="SpinBox" parent="." unique_id=351541659]
+offset_left = 143.0
+offset_top = 565.0
+offset_right = 236.5
+offset_bottom = 596.0
+max_value = 1000.0
+value = 500.0
+rounded = true
+update_on_text_changed = true
+
+[node name="FireButton" type="Button" parent="." unique_id=414442623]
+offset_left = 92.0
+offset_top = 598.0
+offset_right = 238.0
+offset_bottom = 629.0
+text = "Fire!"
+
+[connection signal="value_changed" from="AngleInput" to="." method="_on_angle_input_value_changed"]
+[connection signal="value_changed" from="ForceInput" to="." method="_on_force_input_value_changed"]
+[connection signal="pressed" from="FireButton" to="." method="_on_fire_button_pressed"]

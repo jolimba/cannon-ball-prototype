@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bs48utn7a4ujv"]
+
+[ext_resource type="Script" uid="uid://cs4mbksawn8ru" path="res://scripts/PlayerCannon.gd" id="1_3pe62"]
+[ext_resource type="Texture2D" uid="uid://r41l0l84cn16" path="res://assets/redirect.png" id="1_dgm0w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bsdhw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3pe62"]
+atlas = ExtResource("1_dgm0w")
+region = Rect2(0, 0, 50, 0)
+
+[node name="Cannon" type="CharacterBody2D" unique_id=372735363 node_paths=PackedStringArray("dock_position", "sprite_cannon", "sprite_wheel") groups=["PlayerCannon"]]
+script = ExtResource("1_3pe62")
+dock_position = NodePath("Marker2D")
+sprite_cannon = NodePath("Cannon")
+sprite_wheel = NodePath("Wheel")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=178749852]
+shape = SubResource("RectangleShape2D_bsdhw")
+
+[node name="Cannon" type="Sprite2D" parent="." unique_id=1051515296]
+texture = ExtResource("1_dgm0w")
+offset = Vector2(9, 0)
+hframes = 2
+frame = 1
+
+[node name="Wheel" type="Sprite2D" parent="." unique_id=2131330190]
+texture = SubResource("AtlasTexture_3pe62")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1865756359]
